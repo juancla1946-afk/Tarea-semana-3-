@@ -1,0 +1,6 @@
+Repositorio: Carpeta en la cual se permite generar cambios y trabajar en archivos
+de codigo, generando cambios y procesos sin tener errores altos y perdida de codigos 
+Commit: Es un punto de guardado seguro ya que facilita la realizacion de trabajos
+toma "fotos" de el proyecto y maneja cambios seguros 
+Push: Permite subir a la plataforma los commits generados de un Repositorio local 
+a un repositorio web 
